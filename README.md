@@ -94,7 +94,7 @@ Created by: BHUVAN GK
 ### Smart Alerts
 ![Smart Alerts](Screenshot_20261218_222019_com.android.chrome.jpg)
 
-### Quiz Centre
+### Study Tracker
 ![Quiz Centre](Screenshot_20261218_222028_com.android.chrome.jpg)
 
 ### Screen-Time Tracker
