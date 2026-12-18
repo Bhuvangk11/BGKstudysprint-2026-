@@ -80,4 +80,25 @@ To help students understand their study habits, use their time effectively and d
 ---
 
 Project: StudySprint | IAIB 2026
-Created by: BHUVAN GK 
+Created by: BHUVAN GK   
+
+
+## 6. Screenshots
+
+### Dashboard
+![Dashboard](Screenshot_20261218_222003_com.android.chrome.jpg)
+
+### Study Tracker
+![Study Tracker](Screenshot_20261218_222009_com.android.chrome.jpg)
+
+### Smart Alerts
+![Smart Alerts](Screenshot_20261218_222019_com.android.chrome.jpg)
+
+### Quiz Centre
+![Quiz Centre](Screenshot_20261218_222028_com.android.chrome.jpg)
+
+### Screen-Time Tracker
+![Screen Time](Screenshot_20261218_222037_com.android.chrome.jpg)
+
+### Learning Resources / Profile
+![Learning Resources and Profile](Screenshot_20261218_222043_com.android.chrome.jpg)
