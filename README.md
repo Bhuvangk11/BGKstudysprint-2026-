@@ -89,16 +89,16 @@ Created by: BHUVAN GK
 ![Dashboard](Screenshot_20261218_222003_com.android.chrome.jpg)
 
 ### Screen-Time Tracker
-![Study Tracker](Screenshot_20261218_222009_com.android.chrome.jpg)
+![Study-Time Tracker](Screenshot_20261218_222009_com.android.chrome.jpg)
 
 ### Smart Alerts
 ![Smart Alerts](Screenshot_20261218_222019_com.android.chrome.jpg)
 
 ### Study Tracker
-![Quiz Centre](Screenshot_20261218_222028_com.android.chrome.jpg)
+![Study Tracker](Screenshot_20261218_222028_com.android.chrome.jpg)
 
-### Screen-Time Tracker
-![Screen Time](Screenshot_20261218_222037_com.android.chrome.jpg)
+### Learning Resources 
+![Learning Resources](Screenshot_20261218_222037_com.android.chrome.jpg)
 
-### Learning Resources / Profile
-![Learning Resources and Profile](Screenshot_20261218_222043_com.android.chrome.jpg)
+### Quiz Center
+![Quiz Center](Screenshot_20261218_222043_com.android.chrome.jpg)
