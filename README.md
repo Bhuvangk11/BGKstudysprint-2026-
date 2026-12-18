@@ -88,7 +88,7 @@ Created by: BHUVAN GK
 ### Dashboard
 ![Dashboard](Screenshot_20261218_222003_com.android.chrome.jpg)
 
-### Study Tracker
+### Screen-Time Tracker
 ![Study Tracker](Screenshot_20261218_222009_com.android.chrome.jpg)
 
 ### Smart Alerts
